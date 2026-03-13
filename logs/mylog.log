@@ -1,0 +1,294 @@
+
+[INFO ] 2025-04-21 01:31:33.248 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-21 01:31:33.403 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-21 01:31:33.426 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-21 01:31:44.736 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-21 01:31:44.855 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-21 01:31:44.880 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-21 01:31:56.306 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-21 01:31:58.367 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-21 01:32:04.710 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-21 01:32:06.752 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-21 01:40:46.118 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-21 01:40:46.219 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-21 01:40:46.244 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-21 01:40:57.674 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-21 01:40:57.795 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-21 01:40:57.823 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-21 01:41:09.227 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-21 01:41:11.284 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-21 01:41:17.642 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-21 01:41:19.697 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-21 07:41:19.423 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-21 07:41:19.659 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-21 07:41:19.688 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-21 07:41:31.452 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-21 07:41:31.608 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-21 07:41:31.653 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-21 07:41:43.073 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-21 07:41:45.153 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-21 07:41:51.576 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-21 07:41:53.618 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 00:00:35.238 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 00:00:35.526 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 00:00:35.565 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 00:00:47.250 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 00:00:47.375 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 00:00:47.415 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 00:00:58.883 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 00:01:00.961 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 00:01:07.466 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 00:01:09.527 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 00:06:36.793 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 00:07:10.367 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 00:07:10.482 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 00:07:10.544 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 00:07:22.326 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 00:07:22.501 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 00:07:22.543 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 00:07:33.992 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 00:07:36.064 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 00:07:42.502 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 00:07:44.552 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 00:32:27.174 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:10:30.549 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:15:13.527 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:20:53.253 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:22:47.358 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:25:24.597 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:28:08.299 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:28:54.575 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:34:33.974 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:37:10.897 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:40:15.235 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:42:53.743 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:44:19.777 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:46:16.646 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 01:47:47.851 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:00:05.775 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:00:05.972 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 03:00:05.998 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 03:00:17.244 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 03:00:17.355 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 03:00:17.391 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 03:00:28.726 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 03:00:30.766 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 03:00:37.050 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 03:00:39.102 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 03:01:27.896 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:01:28.039 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 03:01:28.062 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 03:01:39.583 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 03:01:39.704 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 03:01:39.745 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 03:01:51.072 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 03:01:53.122 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 03:01:59.433 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 03:02:01.485 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 03:02:04.257 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:02:24.226 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:02:25.915 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-04-23 03:02:26.056 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-04-23 03:02:26.121 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-04-23 03:02:26.213 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-04-23 03:02:26.369 [main] StepDef5 - User selects DOB
+[INFO ] 2025-04-23 03:02:31.563 [main] StepDef5 - User selects Gender
+[INFO ] 2025-04-23 03:02:31.656 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-04-23 03:02:31.757 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-04-23 03:02:31.836 [main] StepDef5 - User enters the Password
+[INFO ] 2025-04-23 03:02:31.903 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-04-23 03:02:36.948 [main] StepDef5 - user will get a message from the site
+[INFO ] 2025-04-23 03:02:39.728 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:04:29.127 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:06:29.821 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:10:01.404 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:10:51.933 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:10:52.929 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-04-23 03:10:53.055 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-04-23 03:10:53.123 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-04-23 03:10:53.234 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-04-23 03:10:53.427 [main] StepDef5 - User selects DOB
+[INFO ] 2025-04-23 03:10:58.688 [main] StepDef5 - User selects Gender
+[INFO ] 2025-04-23 03:10:58.760 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-04-23 03:10:58.816 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-04-23 03:10:58.907 [main] StepDef5 - User enters the Password
+[INFO ] 2025-04-23 03:10:59.007 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-04-23 03:11:04.054 [main] StepDef5 - user will get a message from the site
+[INFO ] 2025-04-23 03:17:44.201 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 03:17:44.308 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 03:17:44.333 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 03:18:23.131 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:34:36.720 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:34:36.991 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 09:34:37.024 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 09:34:48.864 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 09:34:49.050 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 09:34:49.102 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 09:35:00.665 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 09:35:02.719 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 09:35:09.178 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 09:35:11.232 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 09:35:15.831 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:35:37.739 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:35:39.250 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-04-23 09:35:39.553 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-04-23 09:35:39.686 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-04-23 09:35:39.920 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-04-23 09:35:40.241 [main] StepDef5 - User selects DOB
+[INFO ] 2025-04-23 09:35:45.434 [main] StepDef5 - User selects Gender
+[INFO ] 2025-04-23 09:35:45.513 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-04-23 09:35:45.582 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-04-23 09:35:45.664 [main] StepDef5 - User enters the Password
+[INFO ] 2025-04-23 09:35:45.747 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-04-23 09:35:50.801 [main] StepDef5 - user will get a message from the site
+[INFO ] 2025-04-23 09:38:01.189 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:38:01.408 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 09:38:01.437 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 09:38:13.538 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 09:38:13.695 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 09:38:13.770 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 09:38:25.219 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 09:38:27.292 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 09:38:33.691 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 09:38:35.749 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 09:38:39.218 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:38:59.469 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 09:39:00.413 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-04-23 09:39:00.570 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-04-23 09:39:00.696 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-04-23 09:39:00.947 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-04-23 09:39:01.289 [main] StepDef5 - User selects DOB
+[INFO ] 2025-04-23 09:39:06.602 [main] StepDef5 - User selects Gender
+[INFO ] 2025-04-23 09:39:06.807 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-04-23 09:39:06.937 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-04-23 09:39:07.138 [main] StepDef5 - User enters the Password
+[INFO ] 2025-04-23 09:39:07.291 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-04-23 09:39:12.365 [main] StepDef5 - user will get a message from the site
+[INFO ] 2025-04-23 09:39:15.839 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 13:19:13.118 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:09:16.765 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:23:10.970 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:34:15.265 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:36:44.246 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:38:59.785 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:41:36.347 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:45:37.723 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:46:22.360 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:46:22.576 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 16:46:22.602 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 16:46:34.625 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 16:46:34.767 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 16:46:34.820 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 16:46:46.323 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 16:46:48.407 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 16:46:54.914 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 16:46:56.970 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 16:47:00.395 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:47:09.865 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:47:30.364 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 16:47:31.675 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-04-23 16:47:31.845 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-04-23 16:47:31.921 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-04-23 16:47:32.130 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-04-23 16:47:32.473 [main] StepDef5 - User selects DOB
+[INFO ] 2025-04-23 16:47:37.753 [main] StepDef5 - User selects Gender
+[INFO ] 2025-04-23 16:47:37.869 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-04-23 16:47:38.017 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-04-23 16:47:38.195 [main] StepDef5 - User enters the Password
+[INFO ] 2025-04-23 16:47:38.370 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-04-23 16:47:43.450 [main] StepDef5 - user will get a message from the site
+[INFO ] 2025-04-23 16:47:47.215 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 19:05:41.083 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 19:05:43.218 [main] StepDef5 - User entered Contact Us form details and clicked Submit
+[INFO ] 2025-04-23 19:22:04.275 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 19:22:04.582 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 19:22:04.608 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 19:22:16.780 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 19:22:16.930 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 19:22:16.986 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 19:22:28.511 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 19:22:30.586 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 19:22:37.039 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 19:22:39.108 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 20:06:01.228 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 20:06:01.422 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-04-23 20:06:01.462 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-04-23 20:06:13.134 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-04-23 20:06:13.231 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-04-23 20:06:13.281 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-04-23 20:06:24.825 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-04-23 20:06:26.872 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-04-23 20:06:33.309 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-04-23 20:06:35.380 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-04-23 20:06:39.620 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 20:06:40.873 [main] StepDef5 - User entered Contact Us form details and clicked Submit
+[INFO ] 2025-04-23 20:06:46.806 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 20:07:08.720 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-04-23 20:07:10.102 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-04-23 20:07:10.228 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-04-23 20:07:10.314 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-04-23 20:07:10.448 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-04-23 20:07:10.644 [main] StepDef5 - User selects DOB
+[INFO ] 2025-04-23 20:07:15.868 [main] StepDef5 - User selects Gender
+[INFO ] 2025-04-23 20:07:15.955 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-04-23 20:07:16.035 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-04-23 20:07:16.149 [main] StepDef5 - User enters the Password
+[INFO ] 2025-04-23 20:07:16.241 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-04-23 20:07:21.319 [main] StepDef5 - user will get a message from the site
+[INFO ] 2025-04-23 20:07:28.012 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 12:25:30.514 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 12:25:30.750 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 12:25:30.792 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 12:25:42.304 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 12:25:47.469 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 12:25:49.010 [main] StepDef5 - User entered Contact Us form details and clicked Submit
+[INFO ] 2025-10-26 12:26:02.735 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 12:26:23.433 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 12:26:25.095 [main] StepDef5 - User clicks on SignUp link
+[INFO ] 2025-10-26 12:26:25.252 [main] StepDef5 - User enters the firstname
+[INFO ] 2025-10-26 12:26:25.355 [main] StepDef5 - User enters the LastName
+[INFO ] 2025-10-26 12:26:25.528 [main] StepDef5 - User enters the phoneNumber
+[INFO ] 2025-10-26 12:26:25.820 [main] StepDef5 - User selects DOB
+[INFO ] 2025-10-26 12:26:31.082 [main] StepDef5 - User selects Gender
+[INFO ] 2025-10-26 12:26:31.212 [main] StepDef5 - User enters the cityname
+[INFO ] 2025-10-26 12:26:31.312 [main] StepDef5 - User enters the UserID
+[INFO ] 2025-10-26 12:26:31.418 [main] StepDef5 - User enters the Password
+[INFO ] 2025-10-26 12:26:31.567 [main] StepDef5 - User clicks on signup button
+[INFO ] 2025-10-26 12:26:40.320 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 17:30:20.427 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 17:30:20.641 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 17:30:20.661 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 17:30:31.686 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 17:37:18.204 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 17:37:18.434 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 17:37:18.473 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 17:37:30.243 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 17:42:05.341 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 17:42:05.507 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 17:42:05.536 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 17:42:16.940 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 17:45:16.595 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 17:45:16.772 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 17:45:16.799 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 17:45:28.244 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 17:52:17.183 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 17:52:17.407 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 17:52:17.426 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 17:52:29.001 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 17:52:31.296 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-10-26 17:52:31.324 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-10-26 17:52:42.663 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-10-26 17:52:44.706 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-10-26 17:52:50.975 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-10-26 17:52:53.017 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
+[INFO ] 2025-10-26 21:47:23.986 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 21:47:50.864 [main] StepDef5 - User Opens the URL for banking application
+[INFO ] 2025-10-26 21:47:51.016 [main] StepDef5 - user has clicked the Account Details link
+[INFO ] 2025-10-26 21:47:51.041 [main] StepDef5 - new window have opened with the banking site
+[INFO ] 2025-10-26 21:48:02.137 [main] StepDef5 - user has selected a name from the Your Name dropdown
+[INFO ] 2025-10-26 21:48:04.430 [main] StepDef5 - user has clicked the login button
+[INFO ] 2025-10-26 21:48:04.464 [main] StepDef5 - the banking home page is displayed and verified for correct
+[INFO ] 2025-10-26 21:48:15.816 [main] StepDef5 - the user has deposited the amount
+[INFO ] 2025-10-26 21:48:17.878 [main] StepDef5 - deposited amount is reflecting in the balance
+[INFO ] 2025-10-26 21:48:24.210 [main] StepDef5 - user has withdrawn the entire deposited amount
+[INFO ] 2025-10-26 21:48:26.272 [main] StepDef5 - After withdrawal of total amount, Account balance is zero
